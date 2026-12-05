@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment Tracker | Smart Campus Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section id="assignmentSection">
+        <h1>Assignment Tracker</h1>
+        <p>Organize your assignments and never miss a deadline.</p>
+
+        <form id="assignmentForm">
+            <label for="assignmentName">Assignment Name</label>
+            <input type="text" id="assignmentName" placeholder="Enter assignment name" required>
+
+            <label for="assignmentSubject">Subject</label>
+            <input type="text" id="assignmentSubject" placeholder="Enter subject" required>
+
+            <label for="assignmentDate">Due Date</label>
+            <input type="date" id="assignmentDate" required>
+
+            <button type="submit">Add Assignment</button>
+        </form>
+
+        <h2>My Assignments</h2>
+        <ul id="assignmentList"></ul>
+
+        <button onclick="window.location.href='index.html'">
+            Back to Home
+        </button>
+    </section>
+
+    <script src="assignment.js"></script>
+</body>
+</html>

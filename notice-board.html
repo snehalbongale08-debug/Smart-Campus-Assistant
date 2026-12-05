@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Notice Board | Smart Campus Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section id="noticeSection">
+        <h1>Digital Notice Board</h1>
+        <p>Stay updated with important college announcements.</p>
+
+        <form id="noticeForm">
+
+            <label for="noticeTitle">Notice Title</label>
+            <input type="text" id="noticeTitle"
+                   placeholder="Enter notice title" required>
+
+            <label for="noticeCategory">Category</label>
+            <select id="noticeCategory" required>
+                <option value="">Select Category</option>
+                <option value="Academic">Academic</option>
+                <option value="Events">Events</option>
+                <option value="Exams">Exams</option>
+                <option value="General">General</option>
+            </select>
+
+            <label for="noticeDetails">Notice Details</label>
+            <textarea id="noticeDetails"
+                      placeholder="Write notice details" required></textarea>
+
+            <label for="noticeDate">Date</label>
+            <input type="date" id="noticeDate" required>
+
+            <button type="submit">Publish Notice</button>
+
+        </form>
+
+        <h2>Latest Notices</h2>
+        <ul id="noticeList"></ul>
+
+        <button onclick="window.location.href='index.html'">
+            Back to Home
+        </button>
+
+    </section>
+
+    <script src="notice-board.js"></script>
+</body>
+</html>

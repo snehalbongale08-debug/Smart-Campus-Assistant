@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Timetable - Smart Campus Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="timetable-page">
+
+    <header>
+        <h1>Smart Timetable</h1>
+        <p>Organize your college lectures smartly!</p>
+    </header>
+
+    <main>
+        <section id="timetableSection">
+
+            <h2>My Smart Timetable</h2>
+            <p>Add and manage your daily lectures.</p>
+
+            <form id="timetableForm">
+
+                <label>Select Day:</label>
+                <select id="day" required>
+                    <option value="">Select Day</option>
+                    <option>Monday</option>
+                    <option>Tuesday</option>
+                    <option>Wednesday</option>
+                    <option>Thursday</option>
+                    <option>Friday</option>
+                    <option>Saturday</option>
+                </select>
+
+                <label>Subject:</label>
+                <input type="text" id="subject"
+                    placeholder="Enter subject" required>
+
+                <label>Lecture Time:</label>
+                <input type="time" id="lectureTime" required>
+
+                <button type="submit">Add Lecture</button>
+
+            </form>
+
+            <h3>My Lectures</h3>
+            <ul id="lectureList"></ul>
+
+            <button type="button" onclick="window.location.href='index.html'">
+                Back to Home
+            </button>
+
+        </section>
+    </main>
+
+    <script src="timetable.js"></script>
+
+</body>
+</html>

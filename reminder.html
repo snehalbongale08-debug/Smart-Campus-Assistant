@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Reminders | Smart Campus Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section id="reminderSection">
+        <h1>Smart Reminders</h1>
+        <p>Stay organized and never forget important tasks.</p>
+
+        <form id="reminderForm">
+            <label for="reminderTitle">Reminder Title</label>
+            <input type="text" id="reminderTitle"
+                   placeholder="Enter reminder title" required>
+
+            <label for="reminderDate">Date</label>
+            <input type="date" id="reminderDate" required>
+
+            <label for="reminderTime">Time</label>
+            <input type="time" id="reminderTime" required>
+
+            <button type="submit">Add Reminder</button>
+        </form>
+
+        <h2>My Reminders</h2>
+        <ul id="reminderList"></ul>
+
+        <button onclick="window.location.href='index.html'">
+            Back to Home
+        </button>
+    </section>
+
+    <script src="reminder.js"></script>
+</body>
+</html>

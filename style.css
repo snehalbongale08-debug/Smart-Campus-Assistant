@@ -1,0 +1,1361 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family:Arial, sans-serif;
+    background:#f2f6fc;
+    color:#26344a;
+}
+header{
+    background: linear-gradient(135deg, #174ea6, #087e8b);
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+header h1{
+    font-size:34px;
+    margin-bottom:12px;
+}
+header p{
+    font-size:17px;
+}
+main{
+    max-width:1150px;
+    margin:40px auto;
+    padding:20px;
+}
+main h2{
+    font-size:28px;
+    margin-bottom:12px;
+}
+main>p{
+    color:#65748b;
+    margin-bottom:30px;
+}
+.features{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:22px;
+}
+.card{
+    background: white;
+    padding: 28px 22px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+    border: 1px solid #e5ebf3;
+    transition: 0.3s;
+}
+.card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0,0,0,0.12);
+}
+.card h3{
+    font-size: 19px;
+    margin-bottom: 14px;
+    color:#174ea6;
+}
+.card p{
+    color:#65748b;
+    line-height:1.6;
+}
+footer{
+    background:#172b4d;
+    color:white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 50px;
+}
+@media(max-width:768px){
+    .features{
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+@media(max-width:500px){
+    .features{
+        grid-template-columns: 1fr;
+    }
+    header h1{
+        font-size:27px;
+    }
+}
+
+/* =================================
+   ASSIGNMENT TRACKER - PREMIUM LAVENDER
+================================= */
+
+#assignmentSection {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 38px;
+    background: #ffffff;
+    color: #30264b;
+    border: 1px solid #eee7ff;
+    border-radius: 24px;
+    box-shadow: 0 12px 35px rgba(80, 50, 130, 0.10);
+}
+
+#assignmentSection h1 {
+    color: #6741b8;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+#assignmentSection > p {
+    color: #887b9f;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+#assignmentForm {
+    display: grid;
+    gap: 13px;
+    margin-top: 20px;
+}
+
+#assignmentForm label {
+    color: #493574;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+#assignmentForm input {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #e2d8f5;
+    border-radius: 12px;
+    background: #faf8ff;
+    color: #30264b;
+    font-size: 15px;
+    transition: 0.25s;
+}
+
+#assignmentForm input:focus {
+    outline: none;
+    border-color: #9270e0;
+    background: white;
+    box-shadow: 0 0 0 4px rgba(146, 112, 224, 0.12);
+}
+
+#assignmentForm button {
+    background: linear-gradient(120deg, #7652c8, #a58ae8);
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.25s;
+}
+
+#assignmentForm button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 7px 16px rgba(118, 82, 200, 0.22);
+}
+
+#assignmentSection h2 {
+    color: #493574;
+    font-size: 25px;
+    margin: 35px 0 20px;
+}
+
+#assignmentList {
+    list-style: none;
+    display: grid;
+    gap: 15px;
+    padding: 0;
+}
+
+#assignmentList li {
+    background: #faf8ff;
+    border: 1px solid #e9e0f8;
+    border-left: 5px solid #9270e0;
+    padding: 20px;
+    border-radius: 14px;
+    color: #493574;
+    line-height: 2;
+    overflow-wrap: anywhere;
+    transition: 0.25s;
+}
+
+#assignmentList li:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(80, 50, 130, 0.08);
+}
+
+#assignmentList button {
+    padding: 9px 15px;
+    margin: 6px 6px 0 0;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+#assignmentList button:hover {
+    opacity: 0.85;
+    transform: translateY(-2px);
+}
+
+#assignmentList button:first-of-type {
+    background: #7652c8;
+    color: white;
+}
+
+#assignmentList button:nth-of-type(2) {
+    background: #9270e0;
+    color: white;
+}
+
+#assignmentList button:nth-of-type(3) {
+    background: #e58aa9;
+    color: white;
+}
+
+#assignmentSection > button {
+    margin-top: 28px;
+    padding: 12px 22px;
+    background: #f0eaff;
+    color: #6741b8;
+    border: 1px solid #ded1f5;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+#assignmentSection > button:hover {
+    background: #6741b8;
+    color: white;
+}
+
+@media(max-width: 600px) {
+    #assignmentSection {
+        margin: 18px 12px;
+        padding: 22px;
+    }
+
+    #assignmentSection h1 {
+        font-size: 26px;
+    }
+
+    #assignmentSection h2 {
+        font-size: 22px;
+    }
+}
+/* SMART TIMETABLE - UNIQUE DESIGN */
+
+#timetableSection {
+    margin-top: 35px;
+    padding: 30px;
+    background: linear-gradient(135deg, #102b50, #075b78);
+    color: white;
+    border-radius: 22px;
+    box-shadow: 0 10px 30px rgba(0, 80, 120, 0.2);
+}
+
+#timetableSection h2 {
+    color: #ffffff;
+    font-size: 27px;
+    margin-bottom: 25px;
+}
+
+#timetableSection h3 {
+    color: #70f0e5;
+    margin: 25px 0 15px;
+}
+
+#timetableForm {
+    display: grid;
+    gap: 12px;
+}
+
+#timetableForm label {
+    color: #d5faff;
+    font-weight: bold;
+}
+
+#timetableForm input,
+#timetableForm select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #3b9db4;
+    border-radius: 10px;
+    background: #163e62;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+#timetableForm input:focus,
+#timetableForm select:focus {
+    border-color: #70f0e5;
+    box-shadow: 0 0 0 3px rgba(112, 240, 229, 0.15);
+}
+
+#timetableForm button {
+    background: linear-gradient(135deg, #70f0e5, #42a5ff);
+    color: #102b50;
+    font-weight: bold;
+    padding: 13px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 8px;
+}
+
+#lectureList {
+    list-style: none;
+    display: grid;
+    gap: 14px;
+}
+
+#lectureList li {
+    background: #16466b;
+    border: 1px solid #328da8;
+    padding: 18px;
+    border-radius: 14px;
+    color: white;
+    line-height: 2;
+}
+
+#lectureList button {
+    padding: 8px 13px;
+    margin: 5px 5px 0 0;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#lectureList button:first-of-type {
+    background: #42a5ff;
+    color: white;
+}
+
+#lectureList button:nth-of-type(2) {
+    background: #ff758c;
+    color: white;
+}
+
+#closeTimetable {
+    margin-top: 22px;
+    padding: 11px 20px;
+    border: 1px solid #70f0e5;
+    border-radius: 9px;
+    background: transparent;
+    color: white;
+    cursor: pointer;
+}
+
+@media(max-width: 600px) {
+    #timetableSection {
+        padding: 18px;
+    }
+
+    #timetableSection h2 {
+        font-size: 23px;
+    }
+}
+
+/* ==============================
+   SMART REMINDERS - ORANGE & PINK THEME
+============================== */
+
+#reminderSection {
+    background: linear-gradient(135deg, #fff3e8, #ffe4f0);
+    padding: 28px;
+    margin: 30px auto;
+    border-radius: 20px;
+    box-shadow: 0 8px 25px rgba(120, 50, 80, 0.12);
+    max-width: 850px;
+    border: 2px solid #ffd0df;
+}
+
+#reminderSection h2 {
+    color: #a83262;
+    font-size: 28px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+#reminderSection p {
+    color: #65445a;
+    text-align: center;
+}
+
+#reminderSection h3 {
+    color: #d65b28;
+    margin-top: 25px;
+}
+
+#reminderForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+#reminderForm label {
+    color: #79344f;
+    font-weight: bold;
+}
+
+#reminderForm input {
+    padding: 12px;
+    border: 1px solid #f2a6bf;
+    border-radius: 10px;
+    font-size: 15px;
+    background: #fff;
+}
+
+#reminderForm input:focus {
+    outline: none;
+    border: 2px solid #e66b91;
+    box-shadow: 0 0 8px rgba(230, 107, 145, 0.2);
+}
+
+#reminderForm button {
+    background: linear-gradient(135deg, #ff8a3d, #ed5790);
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#reminderList {
+    list-style: none;
+    padding: 0;
+}
+
+#reminderList li {
+    background: white;
+    color: #39283a;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 12px;
+    border-left: 5px solid #f28b42;
+    box-shadow: 0 3px 10px rgba(80, 30, 60, 0.08);
+}
+
+#reminderList button {
+    background: #29334f;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    margin: 8px 5px 0 0;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+#reminderList button:last-child {
+    background: #e65c79;
+}
+
+#closeReminders {
+    background: #29334f;
+    color: white;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+    #reminderSection {
+        padding: 18px;
+        margin: 15px 5px;
+    }
+
+    #reminderSection h2 {
+        font-size: 23px;
+    }
+
+    #reminderList li {
+        overflow-wrap: anywhere;
+    }
+}
+
+/* ==============================
+   AI STUDY PLANNER - PURPLE & BLUE THEME
+============================== */
+
+#studyPlannerSection {
+    background: linear-gradient(135deg, #eeeaff, #e2f0ff);
+    padding: 28px;
+    margin: 30px auto;
+    max-width: 850px;
+    border-radius: 20px;
+    border: 2px solid #c9baff;
+    box-shadow: 0 8px 25px rgba(70, 60, 140, 0.12);
+}
+
+#studyPlannerSection h2 {
+    color: #5936a8;
+    text-align: center;
+    font-size: 28px;
+}
+
+#studyPlannerSection p {
+    color: #41466b;
+}
+
+#studyPlannerForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+#studyPlannerForm label {
+    color: #49378b;
+    font-weight: bold;
+}
+
+#studyPlannerForm input {
+    padding: 12px;
+    border: 1px solid #b8a9ee;
+    border-radius: 10px;
+    background: white;
+    font-size: 15px;
+}
+
+#studyPlannerForm input:focus {
+    outline: none;
+    border: 2px solid #7655d6;
+    box-shadow: 0 0 8px rgba(118, 85, 214, 0.2);
+}
+
+#studyPlannerForm button {
+    background: linear-gradient(135deg, #7655d6, #3189e8);
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#studyPlanResult {
+    background: white;
+    padding: 20px;
+    margin-top: 22px;
+    border-radius: 14px;
+    border-left: 5px solid #7655d6;
+    color: #30345c;
+    line-height: 1.7;
+}
+
+#studyPlanResult h3 {
+    color: #5936a8;
+}
+
+#studyPlanResult li {
+    margin: 8px 0;
+}
+
+#closeStudyPlanner {
+    background: #30345c;
+    color: white;
+    border: none;
+    padding: 11px 20px;
+    border-radius: 9px;
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+@media (max-width: 600px) {
+    #studyPlannerSection {
+        padding: 18px;
+        margin: 15px 5px;
+    }
+
+    #studyPlannerSection h2 {
+        font-size: 23px;
+    }
+}
+
+
+/* ==============================
+   DIGITAL NOTICE BOARD - GREEN & TEAL
+============================== */
+
+#noticeSection {
+    background: linear-gradient(135deg, #e5fff4, #e2f7ff);
+    padding: 28px;
+    margin: 30px auto;
+    max-width: 850px;
+    border-radius: 20px;
+    border: 2px solid #a5e8d0;
+    box-shadow: 0 8px 25px rgba(20, 120, 100, 0.12);
+}
+
+#noticeSection h2 {
+    color: #087f65;
+    text-align: center;
+    font-size: 28px;
+}
+
+#noticeSection p {
+    color: #356b68;
+    text-align: center;
+}
+
+#noticeForm {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 22px;
+}
+
+#noticeForm label {
+    color: #087f65;
+    font-weight: bold;
+}
+
+#noticeForm input,
+#noticeForm select,
+#noticeForm textarea {
+    padding: 12px;
+    border: 1px solid #8bd8c3;
+    border-radius: 10px;
+    background: white;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+#noticeForm textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+#noticeForm input:focus,
+#noticeForm select:focus,
+#noticeForm textarea:focus {
+    outline: none;
+    border: 2px solid #12a889;
+    box-shadow: 0 0 8px rgba(18, 168, 137, 0.2);
+}
+
+#noticeForm button {
+    background: linear-gradient(135deg, #079b76, #16b8b0);
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#noticeSection h3 {
+    color: #087f65;
+    margin-top: 25px;
+}
+
+#noticeList {
+    list-style: none;
+    padding: 0;
+}
+
+#noticeList li {
+    background: white;
+    color: #294b48;
+    padding: 16px;
+    margin: 12px 0;
+    border-radius: 12px;
+    border-left: 5px solid #12a889;
+    box-shadow: 0 3px 10px rgba(20, 100, 90, 0.08);
+    overflow-wrap: anywhere;
+}
+
+#noticeList button {
+    background: #087f65;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    margin: 8px 5px 0 0;
+    border-radius: 7px;
+    cursor: pointer;
+}
+
+#noticeList button:last-child {
+    background: #d9534f;
+}
+
+#closeNotices {
+    background: #245b59;
+    color: white;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+@media (max-width: 600px) {
+    #noticeSection {
+        padding: 18px;
+        margin: 15px 5px;
+    }
+
+    #noticeSection h2 {
+        font-size: 23px;
+    }
+}
+/* =================================
+   SMART CAMPUS ASSISTANT
+   LAVENDER PURPLE HOME PAGE
+================================= */
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f7f4ff;
+    color: #30264b;
+    margin: 0;
+}
+
+/* HEADER */
+
+.main-header {
+    background: #ffffff;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee8ff;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    font-size: 38px;
+}
+
+.logo h1 {
+    font-size: 22px;
+    color: #6741b8;
+    margin: 0;
+}
+
+.logo p {
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #9a83c9;
+    margin: 4px 0 0;
+}
+
+.header-tag {
+    background: #f0eaff;
+    color: #7049bd;
+    padding: 9px 16px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* MAIN DASHBOARD */
+
+.dashboard {
+    max-width: 1200px;
+    margin: 35px auto;
+    padding: 0 25px;
+}
+
+/* WELCOME SECTION */
+
+.welcome-section {
+    background: linear-gradient(120deg, #7652c8, #a58ae8);
+    color: white;
+    padding: 45px;
+    border-radius: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 12px 30px rgba(110, 75, 180, 0.16);
+}
+
+.welcome-label {
+    color: #a58bd8;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.welcome-section .welcome-label {
+    color: #eee4ff;
+}
+
+.welcome-section h2 {
+    font-size: 34px;
+    margin: 15px 0;
+}
+
+.welcome-section p {
+    color: #f2ecff;
+    line-height: 1.7;
+}
+
+.welcome-icon {
+    font-size: 75px;
+}
+
+/* OVERVIEW */
+
+.overview {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin: 30px 0 45px;
+}
+
+.overview-card {
+    background: white;
+    padding: 23px;
+    border-radius: 18px;
+    border: 1px solid #eee7ff;
+    box-shadow: 0 5px 18px rgba(80, 50, 130, 0.05);
+}
+
+.overview-card span {
+    font-size: 28px;
+}
+
+.overview-card h3 {
+    color: #7049bd;
+    font-size: 20px;
+    margin: 12px 0 5px;
+}
+
+.overview-card p {
+    color: #9285aa;
+    margin: 0;
+}
+
+/* FEATURE HEADING */
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 22px;
+}
+
+.section-heading h2 {
+    color: #39285e;
+    font-size: 27px;
+    margin-top: 9px;
+}
+
+.section-heading > p {
+    color: #9685b5;
+    font-size: 14px;
+}
+
+/* FEATURE CARDS */
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    min-height: 190px;
+    border-radius: 20px;
+    border: 1px solid #eee7ff;
+    box-shadow: 0 5px 18px rgba(80, 50, 130, 0.06);
+    transition: all 0.3s ease;
+    cursor: pointer;
+    position: relative;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 14px 28px rgba(100, 65, 170, 0.13);
+    border-color: #c9b5f4;
+}
+
+.card-icon {
+    font-size: 34px;
+    display: block;
+    margin-bottom: 18px;
+}
+
+.card-number {
+    position: absolute;
+    right: 22px;
+    top: 22px;
+    color: #c8b8e9;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.card h3 {
+    color: #493574;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #8a809d;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.card-link {
+    display: inline-block;
+    margin-top: 12px;
+    color: #8058c9;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+/* INDIVIDUAL CARD ACCENTS */
+
+.timetable-card {
+    border-top: 4px solid #9270e0;
+}
+
+.assignment-card {
+    border-top: 4px solid #b17ce8;
+}
+
+.reminder-card {
+    border-top: 4px solid #e69bc7;
+}
+
+.planner-card {
+    border-top: 4px solid #8b91e9;
+}
+
+.notice-card {
+    border-top: 4px solid #83b9d8;
+}
+
+/* FOOTER */
+
+.main-footer {
+    background: #30264b;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 65px;
+}
+
+.main-footer h3 {
+    margin-bottom: 10px;
+}
+
+.main-footer p {
+    color: #d1c6e8;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+    .features {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .section-heading {
+        align-items: start;
+        flex-direction: column;
+        gap: 8px;
+    }
+}
+
+@media (max-width: 600px) {
+    .main-header {
+        padding: 18px;
+    }
+
+    .logo h1 {
+        font-size: 18px;
+    }
+
+    .header-tag {
+        font-size: 9px;
+        padding: 8px;
+    }
+
+    .dashboard {
+        padding: 0 15px;
+    }
+
+    .welcome-section {
+        padding: 25px;
+    }
+
+    .welcome-section h2 {
+        font-size: 25px;
+    }
+
+    .welcome-icon {
+        font-size: 42px;
+    }
+
+    .overview {
+        grid-template-columns: 1fr;
+    }
+
+    .features {
+        grid-template-columns: 1fr;
+    }
+}
+/* =====================================
+   SMART TIMETABLE - TEAL MINT PREMIUM
+===================================== */
+
+.timetable-page {
+    background: #eff8f5;
+    color: #203c38;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* HEADER */
+
+.tt-header {
+    background: #ffffff;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #dcece6;
+}
+
+.tt-brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.tt-logo {
+    width: 52px;
+    height: 52px;
+    background: #dff5ec;
+    border-radius: 15px;
+    display: grid;
+    place-items: center;
+    font-size: 29px;
+}
+
+.tt-brand h1 {
+    font-size: 23px;
+    color: #087b68;
+    margin: 0;
+}
+
+.tt-brand p {
+    font-size: 10px;
+    letter-spacing: 2px;
+    color: #83a99d;
+    margin-top: 5px;
+}
+
+.tt-home-btn {
+    background: #e3f5ed;
+    color: #087b68;
+
+    border: 1px solid #c8e8dc;
+    padding: 11px 19px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.25s;
+}
+
+.tt-home-btn:hover {
+    background: #087b68;
+    color: white;
+}
+
+/* MAIN */
+
+.tt-main {
+    max-width: 1080px;
+    margin: 38px auto;
+    padding: 0 22px;
+}
+
+/* WELCOME BANNER */
+
+.tt-welcome {
+    background: linear-gradient(120deg, #087b68, #20a889);
+    color: white;
+    padding: 42px;
+    border-radius: 22px;
+    margin-bottom: 30px;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 12px 28px rgba(8, 123, 104, 0.15);
+}
+
+.tt-welcome::after {
+    content: "📅";
+    position: absolute;
+    right: 55px;
+    top: 25px;
+    font-size: 85px;
+    opacity: 0.16;
+}
+
+.tt-label {
+    color: #c9f4e5;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.tt-welcome h2 {
+    font-size: 32px;
+    margin: 13px 0 9px;
+}
+
+.tt-welcome p {
+    color: #e2fff4;
+    line-height: 1.7;
+}
+
+/* FORM CARD */
+
+.tt-container {
+    background: white;
+    padding: 35px;
+    border-radius: 22px;
+    border: 1px solid #e0eee8;
+    box-shadow: 0 9px 30px rgba(30, 90, 70, 0.07);
+}
+
+.tt-section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 28px;
+}
+
+.tt-section-heading h2 {
+    color: #087b68;
+    font-size: 25px;
+    margin-bottom: 7px;
+}
+
+.tt-section-heading p {
+    color: #849c94;
+    font-size: 14px;
+}
+
+.tt-calendar-icon {
+    background: #e5f7ef;
+    width: 58px;
+    height: 58px;
+    display: grid;
+    place-items: center;
+    border-radius: 17px;
+    font-size: 30px;
+}
+
+/* FORM */
+
+#timetableForm {
+    display: grid;
+    gap: 13px;
+}
+
+#timetableForm label {
+    color: #365d52;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+#timetableForm input,
+#timetableForm select {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid #d7e9e1;
+    border-radius: 11px;
+    background: #f7fbf9;
+    color: #29473e;
+    font-size: 15px;
+    transition: 0.2s;
+}
+
+#timetableForm input:focus,
+#timetableForm select:focus {
+    outline: none;
+    background: white;
+    border-color: #20a889;
+    box-shadow: 0 0 0 4px rgba(32, 168, 137, 0.11);
+}
+
+#timetableForm button {
+    background: linear-gradient(120deg, #087b68, #20a889);
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 11px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 9px;
+    box-shadow: 0 5px 13px rgba(8, 123, 104, 0.17);
+    transition: 0.25s;
+}
+
+#timetableForm button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(8, 123, 104, 0.22);
+}
+
+/* LECTURES */
+
+.tt-lecture-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 35px 0 17px;
+}
+
+.tt-lecture-heading h3 {
+    color: #087b68;
+    font-size: 21px;
+}
+
+.tt-lecture-heading span {
+    color: #83a99d;
+    font-size: 12px;
+    background: #e9f7f0;
+    padding: 7px 12px;
+    border-radius: 20px;
+}
+
+#lectureList {
+    list-style: none;
+    display: grid;
+    gap: 14px;
+}
+
+#lectureList li {
+    background: #f4faf7;
+    border: 1px solid #dceee5;
+    border-left: 5px solid #20a889;
+    padding: 19px;
+    border-radius: 13px;
+    color: #36574c;
+    line-height: 1.9;
+    overflow-wrap: anywhere;
+    transition: 0.2s;
+}
+
+#lectureList li:hover {
+    background: #eaf7f0;
+    transform: translateX(3px);
+}
+
+#lectureList button {
+    padding: 9px 16px;
+    margin: 7px 7px 0 0;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+#lectureList button:first-of-type {
+    background: #087b68;
+    color: white;
+}
+
+#lectureList button:nth-of-type(2) {
+    background: #ffe6e5;
+    color: #c34e4b;
+}
+
+/* FOOTER */
+
+.tt-footer {
+    background: #173e35;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 60px;
+}
+
+.tt-footer p {
+    color: #c8e4d8;
+    font-size: 13px;
+    margin: 5px;
+}
+
+/* MOBILE */
+
+@media(max-width: 600px) {
+    .tt-header {
+        padding: 16px;
+        gap: 10px;
+    }
+
+    .tt-brand h1 {
+        font-size: 18px;
+    }
+
+    .tt-home-btn {
+        padding: 9px;
+        font-size: 12px;
+    }
+
+    .tt-main {
+        padding: 0 14px;
+    }
+
+    .tt-welcome {
+        padding: 27px;
+    }
+
+    .tt-welcome h2 {
+        font-size: 25px;
+    }
+
+    .tt-welcome::after {
+        right: 15px;
+        font-size: 55px;
+    }
+
+    .tt-container {
+        padding: 20px;
+    }
+
+    .tt-section-heading h2 {
+        font-size: 21px;
+    }
+}
+
+
+/* TIMETABLE DESIGN FIX */
+.timetable-page #timetableSection {
+    background: #ffffff !important;
+    color: #203c38 !important;
+    border: 1px solid #e0eee8 !important;
+    box-shadow: 0 9px 30px rgba(30, 90, 70, 0.07) !important;
+    padding: 35px !important;
+    border-radius: 22px !important;
+}
+
+.timetable-page #timetableSection h2,
+.timetable-page #timetableSection h3 {
+    color: #087b68 !important;
+}

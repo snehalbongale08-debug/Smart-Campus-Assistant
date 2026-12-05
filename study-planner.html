@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Study Planner | Smart Campus Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section id="studyPlannerSection">
+        <h1>AI Study Planner</h1>
+        <p>Plan your study sessions and organize your learning.</p>
+
+        <form id="studyPlannerForm">
+
+            <label for="studySubject">Subject</label>
+            <input type="text" id="studySubject"
+                   placeholder="Enter subject" required>
+
+            <label for="studyTopic">Topic</label>
+            <input type="text" id="studyTopic"
+                   placeholder="Enter topic" required>
+
+            <label for="studyHours">Available Study Hours</label>
+            <input type="number" id="studyHours"
+                   min="1" max="12" placeholder="Enter hours" required>
+
+            <button type="submit">Generate Study Plan</button>
+
+        </form>
+
+        <div id="studyPlanResult"></div>
+
+        <button onclick="window.location.href='index.html'">
+            Back to Home
+        </button>
+    </section>
+
+    <script src="study-planner.js"></script>
+</body>
+</html>
