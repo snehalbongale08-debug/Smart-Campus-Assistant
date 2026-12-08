@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Study Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">
+            <span class="logo-icon">🎓</span>
+            <div>
+                <h1>Smart Campus</h1>
+                <p>ASSISTANT</p>
+            </div>
+        </div>
+        <a href="index.html" class="header-tag">← Dashboard</a>
+    </header>
+
+    <main class="ai-page">
+
+        <section class="ai-welcome">
+            <span class="ai-icon">🧠</span>
+            <h2>AI Study Assistant</h2>
+            <p>Your personal learning companion, powered by AI.</p>
+            <span class="ai-status">● AI Assistant Ready</span>
+        </section>
+
+        <section class="chat-container">
+
+            <div class="chat-heading">
+                <h3>💬 Ask Your Question</h3>
+                <p>Ask anything related to your studies.</p>
+            </div>
+
+            <div class="chat-messages" id="chatMessages">
+                <div class="ai-message">
+                    <strong>AI Assistant</strong>
+                    <p>Hello! 👋 How can I help you with your studies today?</p>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <textarea
+                    id="userQuestion"
+                    placeholder="Type your question here..."
+                    rows="2"
+                ></textarea>
+
+                <button id="sendQuestion">Send ➤</button>
+            </div>
+
+            <p class="chat-note">
+                Powered by Ollama and Qwen 2.5 AI Model
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <h3>Smart Campus Assistant</h3>
+        <p>Making College Life Smarter & Easier.</p>
+    </footer>
+    <script src="ai-assistant.js"></script>
+
+</body>
+</html>

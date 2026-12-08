@@ -6,7 +6,8 @@ document.addEventListener("DOMContentLoaded", function () {
         "assignmentCard": "assignment.html",
         "reminderCard": "reminder.html",
         "studyPlannerCard": "study-planner.html",
-        "noticeCard": "notice-board.html"
+        "noticeCard": "notice-board.html",
+        "aiAssistantCard":"ai-assistant.html"
     };
 
     Object.keys(pages).forEach(function (cardId) {

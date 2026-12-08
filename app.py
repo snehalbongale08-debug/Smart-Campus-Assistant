@@ -1,6 +1,9 @@
+
 from flask import Flask, jsonify, request
 from flask_cors import CORS
 import sqlite3
+import urllib.request
+import json
 
 app = Flask(__name__)
 CORS(app)
@@ -57,6 +60,68 @@ def get_students():
     ).fetchall()
     connection.close()
     return jsonify([dict(student) for student in students])
+
+def get_assignment_context():
+    connection = get_database()
+
+    rows = connection.execute(
+        "SELECT title, subject, deadline, status FROM assignments ORDER BY id DESC"
+    ).fetchall()
+
+    connection.close()
+
+    if not rows:
+        return "The student has no assignments currently."
+
+    assignment_info = []
+
+    for row in rows:
+        assignment_info.append(
+            f"Assignment: {row['title']}, "
+            f"Subject: {row['subject']}, "
+            f"Deadline: {row['deadline']}, "
+            f"Status: {row['status']}"
+        )
+
+    return "\n".join(assignment_info)
+
+def get_timetable_context():
+    connection=get_database()
+    
+    rows=connection.execute(
+        "SELECT day, subject, time FROM lectures ORDER BY id"
+    ).fetchall()
+    connection.close()
+    if not rows:
+        return "The student has no lectures scheduled."
+    
+    lecture_info=[]
+    for row in rows:
+        lecture_info.append(
+            f"Day:{row['day']},"
+            f"Subject:{row['subject']},"
+            f"Time:{row['time']}"
+    )
+        return "\n".join(lecture_info)
+    
+def get_reminder_context():
+    connection=get_database()
+        
+    rows=connection.execute(
+    "SELECT title, date, time FROM reminders ORDER BY id"
+    ).fetchall()
+    connection.close()
+    if not rows:
+        return "The student has no reminders currently."
+    reminder_info=[]
+    
+    for row in rows:
+        reminder_info.append(
+            f"Reminder: {row['title']}, "
+            f"Date: {row['date']}, "
+            f"Time: {row['time']}"
+        )
+        return "\n".join(reminder_info)
 
 # Add Assignment
 @app.route("/api/assignments", methods=["POST"])
@@ -553,6 +618,63 @@ def delete_study_plan(plan_id):
         return jsonify({"error": "Study plan not found"}), 404
 
     return jsonify({"message": "Study plan deleted"})
+
+# AI Assistant using Ollama
+@app.route("/api/ai-assistant", methods=["POST"])
+def ai_assistant():
+    data = request.get_json()
+
+    if not data or not data.get("question"):
+        return jsonify({"error": "Question is required"}), 400
+
+    question = data["question"]
+    assignment_context = get_assignment_context()
+    timetable_context=get_timetable_context()
+    reminder_context=get_reminder_context()
+
+    prompt = f"""
+    You are Smart Campus Assistant. 
+    Student's actual assignments:
+    {assignment_context}
+    Student's timetable:
+    {timetable_context}
+    Student's reminders:
+    {reminder_context}
+    Student's question:
+    {question}
+    {reminder_context}
+   Instructions:
+    - Answer using the actual assignment, timetable and reminder information provided above.
+    - Do not invent assignment, lecture or reminder details.
+    - If no reminder data is available, say so clearly.
+    - Give simple and clear answers.
+    """
+    
+
+    payload = {
+        "model": "qwen2.5:1.5b",
+        "prompt": prompt,
+        "stream": False
+    }
+
+    try:
+        req = urllib.request.Request(
+            "http://localhost:11434/api/generate",
+            data=json.dumps(payload).encode("utf-8"),
+            headers={"Content-Type": "application/json"}
+        )
+
+        with urllib.request.urlopen(req, timeout=120) as response:
+            result = json.loads(response.read().decode("utf-8"))
+
+        return jsonify({
+            "answer": result.get("response", "")
+        })
+
+    except Exception as error:
+        return jsonify({
+            "error": "AI service is not available. Please check Ollama."
+        }), 503
 
 if __name__ == "__main__":
     app.run(debug=True)
